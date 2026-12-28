@@ -30,8 +30,8 @@ No vendor apps on your phone. No hunting for Linux/macOS drivers. Just plug your
 
 | Printer Type | Examples | How Jobs Are Routed |
 | :--- | :--- | :--- |
-| **Inkjet / Laser / Host-Based (Tested)** | Epson L-series (`L3210`), Canon G-series (`G3010`), Brother DCP, etc | **PDF / PostScript** via Ghostscript (`mswinpr2`), **images / text** via GDI (`PrintDocument`), **PWG/URF raster** decoded in memory |
-| **Dot Matrix / POS (Not yet tested)** | Epson `LX-310`, `LQ-310`, `FX-`, `DFX-`, `Generic / Text Only`, Okidata | **Text** via RAW Epson ESC/P (`draft`/`nlq`, condensed, CR+LF normalization, Form Feed), **raw bytes** passed straight through, **PDF/images** via Ghostscript/GDI |
+| **Inkjet (Tested)** | Epson L-series (`L3210`), Canon G-series (`G3010`), Brother DCP, etc | **PDF / PostScript** via Ghostscript (`mswinpr2`), **images / text** via GDI (`PrintDocument`), **PWG/URF raster** decoded in memory |
+| **Dot Matrix (Not yet tested)** | Epson `LX-310`, `LQ-310`, `FX-`, `DFX-`, `Generic / Text Only`, Okidata | **Text** via RAW Epson ESC/P (`draft`/`nlq`, condensed, CR+LF normalization, Form Feed), **raw bytes** passed straight through, **PDF/images** via Ghostscript/GDI |
 | **Virtual PDF Printer (Tested)** | `Microsoft Print to PDF` | Auto-saves PDFs straight to `output_pdfs\` (no interactive Windows *Save As* dialog) |
 
 ---
