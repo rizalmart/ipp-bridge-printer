@@ -22,7 +22,7 @@ No vendor apps on your phone. No hunting for Linux/macOS drivers. Just plug your
 - **Live Default-Printer Tracking:** Leave `TargetPrinterName` blank and the bridge automatically follows changes to your Windows default printer and re-advertises the new name on the network.
 - **Background & Windows Service Modes:** Run interactively with a console, hide the console window in the background, or register it as a native Windows Service that starts automatically on boot.
 - **Live Status & Job Tracking:** Reports printer state, reasons, and job progress back to clients via `winspool.drv`.
-- **Optional WSD / WS-Print Endpoint:** Includes a minimal SOAP 1.2 WS-Print handler (`/wsd/print`) with PostScript driver matching (`1284_CID_MS_PS`).
+- **Optional WSD / WS-Print Endpoint (experimental):** Includes a minimal SOAP 1.2 WS-Print handler (`/wsd/print`) with PostScript driver matching (`1284_CID_MS_PS`).
 
 ---
 
@@ -30,9 +30,9 @@ No vendor apps on your phone. No hunting for Linux/macOS drivers. Just plug your
 
 | Printer Type | Examples | How Jobs Are Routed |
 | :--- | :--- | :--- |
-| **Inkjet / Laser / Host-Based** | Epson L-series (`L3210`), Canon G-series (`G3010`), Brother DCP | **PDF / PostScript** via Ghostscript (`mswinpr2`), **images / text** via GDI (`PrintDocument`), **PWG/URF raster** decoded in memory |
-| **Dot Matrix / POS** | Epson `LX-310`, `LQ-310`, `FX-`, `DFX-`, `Generic / Text Only`, Okidata | **Text** via RAW Epson ESC/P (`draft`/`nlq`, condensed, CR+LF normalization, Form Feed), **raw bytes** passed straight through, **PDF/images** via Ghostscript/GDI |
-| **Virtual PDF Printer** | `Microsoft Print to PDF` | Auto-saves PDFs straight to `output_pdfs\` (no interactive Windows *Save As* dialog) |
+| **Inkjet / Laser / Host-Based (Tested)** | Epson L-series (`L3210`), Canon G-series (`G3010`), Brother DCP, etc | **PDF / PostScript** via Ghostscript (`mswinpr2`), **images / text** via GDI (`PrintDocument`), **PWG/URF raster** decoded in memory |
+| **Dot Matrix / POS (Not yet tested)** | Epson `LX-310`, `LQ-310`, `FX-`, `DFX-`, `Generic / Text Only`, Okidata | **Text** via RAW Epson ESC/P (`draft`/`nlq`, condensed, CR+LF normalization, Form Feed), **raw bytes** passed straight through, **PDF/images** via Ghostscript/GDI |
+| **Virtual PDF Printer (Tested)** | `Microsoft Print to PDF` | Auto-saves PDFs straight to `output_pdfs\` (no interactive Windows *Save As* dialog) |
 
 ---
 
