@@ -94,7 +94,7 @@ IppBridgePrinter.exe --uninstall
 ## 📱 Connecting from Your Devices
 
 - **Windows 10 / 11:** Open *Settings → Bluetooth & devices → Printers & scanners → Add device*.
-  - Manual IPP option: choose *Add manually → Add a printer using an IP address or hostname*, set **Device type** to **IPP Device**, and enter `http://<HOST-IP>:631/ipp/print`.
+  - Manual IPP option: choose *Add manually → Add a printer using an IP address or hostname*, set **Device type** to **IPP Device**, and enter `http://<HOST-IP or mDNS HOSTNAME>:631/ipp/print`.
 - **Linux (CUPS / IPP Everywhere):** Discovered automatically via mDNS (`_ipp._tcp.local`). Add as a **driverless** IPP printer. (NOTE: Select ghostscript driver for old linux distros which doesn't have driverless or ipp-everywhere)
 - **macOS:** Open *System Settings → Printers & Scanners → Add Printer* and pick the advertised printer. (NOTE: Select postscript driver for old macs which doesn't have driverless or ipp-everywhere)
 - **Android (Default Print Service / Mopria):** Connect your phone to the same LAN/Wi-Fi (with AP isolation disabled) and open *Settings → Connected devices → Connection preferences → Printing → Default Print Service*.
